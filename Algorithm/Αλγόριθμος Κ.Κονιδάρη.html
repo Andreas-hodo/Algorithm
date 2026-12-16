@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Αλγόριθμος Κ. Κονιδάρη</title>
+<link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+<div id="box">
+    <h1>Αλγόριθμος Κ. Κονιδάρη</h1>
+    <p class="subtitle">Υπολογισμός ημέρας εβδομάδας</p>
+    <form action="" method="get">
+        <div class="field">
+            <label for="KH">Ημέρα</label>
+            <input type="number" name="KH" id="KH" min="1" max="31" placeholder="01 - 31">
+        </div>
+        <div class="field">
+            <label for="KM">Μήνας</label>
+            <input type="number" name="KM" id="KM" min="1" max="12" placeholder="01 - 12">
+        </div>
+        <div class="field">
+            <label for="KX">Χρόνος (έτος)</label>
+            <input type="number" name="KX" id="KX" min="0" max="99" placeholder="00 - 99">
+        </div>
+        <div class="field">
+            <label for="KC">Αιώνας</label>
+            <input type="number" name="KC" id="KC" min="20" max="21" placeholder="20 - 21">
+        </div>
+    </form>
+    <div class="buttons">
+        <button type="button" id="button_calculate">Υπολογίσμος</button>
+        <button type="button" id="button_reset">Επαναφορά</button>
+    </div>
+    <div id="results">
+        <span id="date_1">ΑΠΟΤΕΛΕΣΜΑΤΑ</span>
+        <div id="result"></div>
+        <div id="label_week"></div>
+        <div id="label_all">
+            <label id="label_day"></label>
+            <label id="label_month"></label>
+            <label id="label_year"></label>
+        </div>
+        <div id="label_error"></div>
+    </div>
+</div>
+<script src="scripts/app.js"></script>
+</body>
+</html>
+
